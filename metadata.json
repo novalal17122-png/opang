@@ -1,0 +1,6 @@
+{
+  "name": "Agency 007 — Portal Operasional Terpadu",
+  "description": "Platform terpadu manajemen operasional bisnis Agency 007 (PCC 07): profil perusahaan, sistem presensi online whitelist, direktori 28 personel & ID Card digital, serta pusat tautan aset menggantikan QR Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
